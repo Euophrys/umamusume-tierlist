@@ -578,7 +578,7 @@ export const SERVER_CONFIG = {
     referenceDocUrl:
       "https://docs.google.com/document/d/11X2P7pLuh-k9E7PhRiD20nDX22rNWtCpC1S4IMx_8pQ/edit?usp=sharing",
     defaultLocale: "en-gl",
-    defaultPresetCards: [30137],
+    defaultPresetCards: [30134, 30137],
     defaultFilters: {
       ssr: [true, false, true, false, true],
       sr: [true, false, true, false, true],
