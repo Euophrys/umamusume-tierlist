@@ -574,11 +574,11 @@ export const SERVER_CONFIG = {
   },
   gl: {
     availableScenarios: ["DYI", "GM", "GL", "MANT", "Aoharu", "URA"],
-    defaultScenario: "GL",
+    defaultScenario: "GM",
     referenceDocUrl:
       "https://docs.google.com/document/d/11X2P7pLuh-k9E7PhRiD20nDX22rNWtCpC1S4IMx_8pQ/edit?usp=sharing",
     defaultLocale: "en-gl",
-    defaultPresetCards: [20031, 20033, 20012, 20015, 30052],
+    defaultPresetCards: [30134, 30137],
     defaultFilters: {
       ssr: [true, false, true, false, true],
       sr: [true, false, true, false, true],
